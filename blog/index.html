@@ -1,0 +1,38 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>حبر وورق | مدونة</title><meta name="description" content="نموذج مدونة عربية بتصنيفات وصفحة قراءة للمقال"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{--bg:#f7f7f5;--card:#ffffff;--ink:#1c1c1c;--mut:#6b6b66;--pri:#111111;--pri2:#333333;--line:#e4e4df;--soft:#efefea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111111;--card:#1a1a1a;--ink:#eeeeea;--mut:#a3a39b;--pri:#f2f2ee;--pri2:#cfcfc8;--line:#2d2d2a;--soft:#232321}}:root[data-theme="dark"]{--bg:#111111;--card:#1a1a1a;--ink:#eeeeea;--mut:#a3a39b;--pri:#f2f2ee;--pri2:#cfcfc8;--line:#2d2d2a;--soft:#232321}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
+.logo{font-weight:800;font-size:21px;color:var(--pri)}
+.btn{display:inline-block;background:var(--pri);color:#fff;text-decoration:none;border:0;border-radius:12px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:not-allowed}.btn.alt{background:var(--card);color:var(--pri);border:1.5px solid var(--pri)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}.hero{padding:36px 0 14px}
+.badge{display:inline-block;background:var(--soft);color:var(--pri);border-radius:20px;padding:2px 14px;font-size:14px;font-weight:700}
+section{padding:28px 0 6px}h1{font-size:clamp(28px,6vw,44px);line-height:1.4;margin:8px 0;font-weight:800}
+h2{font-size:26px;margin:0 0 6px;font-weight:800}.sub{color:var(--mut);margin:0 0 18px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 16px;font:inherit;cursor:pointer}.chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pri);border-color:transparent}
+.ok{background:var(--soft);border-radius:12px;padding:14px;margin-top:14px;text-align:center;font-weight:700}
+.err{color:#d6453d;font-size:14px;margin-top:6px}
+.formbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;max-width:560px;margin:0 auto}
+.pr{font-weight:800;color:var(--pri)}.mut{color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px))}footer a{color:inherit}.a{cursor:pointer}.a h3{margin:6px 0;font-size:19px}.a p{color:var(--mut);margin:0 0 8px;font-size:15px}.a:hover{border-color:var(--pri)}#rb p{margin:0 0 16px}</style></head><body><header><div class="logo" style="color:var(--ink)">✒️ حبر وورق</div><span class="mut" style="font-size:13px">مدونة أفكار وتقنية</span></header>
+<div class="wrap" id="home"><div class="hero"><h1>مقالات قصيرة تفيدك</h1><p class="sub">نكتب عن الإنتاجية والتصميم والعمل الحر.</p></div>
+<div class="chips" id="chips"></div><div class="g" id="l" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div></div>
+<div class="wrap" id="rd" hidden style="max-width:720px"><p><button class="chip" id="bk">→ رجوع للمقالات</button></p><span class="badge" id="rc"></span><h1 id="rt" style="font-size:clamp(26px,5vw,36px)"></h1><p class="mut" id="rm"></p><div id="rb" style="font-size:18px"></div></div><footer>حبر وورق — نموذج مدونة تجريبي (Demo) بمقالات افتراضية · <a href="../">← 3BN</a></footer><script>const $=s=>document.querySelector(s);const A=[['إنتاجية','طريقة بومودورو بدون تعقيد','5 دقايق قراءة',['اشتغل 25 دقيقة بتركيز كامل، وخد راحة خمس دقايق.','بعد أربع دورات خد راحة أطول من 15 لـ 30 دقيقة.','الفكرة مش في المؤقت، الفكرة إنك تحمي وقتك من المقاطعة.']],
+['تصميم','5 أخطاء بتبوّظ أي تصميم','4 دقايق قراءة',['الخطأ الأول: خطوط كتير في صفحة واحدة.','الثاني: ألوان من غير نظام، والتالت: مسافات ضيقة.','الحل إنك تبدأ بنظام بسيط وتلتزم بيه.']],
+['عمل حر','إزاي تسعّر أول مشروع ليك؟','6 دقايق قراءة',['احسب ساعاتك المتوقعة واضرب في سعر ساعتك.','زوّد هامش أمان، وحدد عدد التعديلات من البداية.','اطلب مقدم قبل ما تبدأ.']],
+['تقنية','يعني إيه دومين واستضافة؟','5 دقايق قراءة',['الدومين هو عنوان موقعك، والاستضافة هي المكان اللي بيتخزن فيه.','الدومين بيتجدد سنويًا، والاستضافة شهريًا أو سنويًا.','بعض المواقع الثابتة ممكن تتستضاف مجانًا.']],
+['إنتاجية','قاعدة الدقيقتين','3 دقايق قراءة',['لو المهمة بتاخد أقل من دقيقتين، اعملها فورًا.','ده بيمنع تراكم المهام الصغيرة.']],
+['تقنية','إمتى تحتاج داتا بيز؟','5 دقايق قراءة',['لو موقعك فيه حسابات أو طلبات أو حجوزات، غالبًا هتحتاج داتا بيز.','المواقع التعريفية والصفحات الثابتة مش بتحتاجها.']]];
+let c='الكل';const cs=['الكل','إنتاجية','تصميم','عمل حر','تقنية'];
+function list(){const ch=$('#chips');ch.innerHTML='';cs.forEach(k=>{const b=document.createElement('button');b.className='chip'+(k===c?' on':'');b.textContent=k;b.onclick=()=>{c=k;list()};ch.appendChild(b)});
+const l=$('#l');l.innerHTML='';A.forEach((x,i)=>{if(c!=='الكل'&&x[0]!==c)return;const d=document.createElement('div');d.className='c a';d.innerHTML='<span class="badge"></span><h3></h3><p></p><span class="pr" style="color:var(--ink)">اقرأ المقال ←</span>';
+d.querySelector('.badge').textContent=x[0];d.querySelector('h3').textContent=x[1];d.querySelector('p').textContent=x[3][0];d.onclick=()=>open(i);l.appendChild(d)})}
+function open(i){const x=A[i];$('#home').hidden=true;$('#rd').hidden=false;$('#rc').textContent=x[0];$('#rt').textContent=x[1];$('#rm').textContent=x[2];
+$('#rb').innerHTML='';x[3].forEach(t=>{const p=document.createElement('p');p.textContent=t;$('#rb').appendChild(p)});scrollTo(0,0)}
+$('#bk').onclick=()=>{$('#rd').hidden=true;$('#home').hidden=false};list();</script></body></html>

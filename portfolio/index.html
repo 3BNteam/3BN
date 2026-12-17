@@ -1,0 +1,35 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>نورا سمير | معرض أعمال مصممة جرافيك</title><meta name="description" content="نموذج موقع Portfolio شخصي لمصممة جرافيك"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{--bg:#faf8ff;--card:#ffffff;--ink:#1e1736;--mut:#6b6488;--pri:#7c3aed;--pri2:#5b21b6;--line:#e7e0f5;--soft:#efe8fd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120e1f;--card:#1b1630;--ink:#ede8fa;--mut:#a69fc4;--pri:#a78bfa;--pri2:#8b6df0;--line:#2e2650;--soft:#241d42}}:root[data-theme="dark"]{--bg:#120e1f;--card:#1b1630;--ink:#ede8fa;--mut:#a69fc4;--pri:#a78bfa;--pri2:#8b6df0;--line:#2e2650;--soft:#241d42}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
+.logo{font-weight:800;font-size:21px;color:var(--pri)}
+.btn{display:inline-block;background:var(--pri);color:#fff;text-decoration:none;border:0;border-radius:12px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:not-allowed}.btn.alt{background:var(--card);color:var(--pri);border:1.5px solid var(--pri)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}.hero{padding:36px 0 14px}
+.badge{display:inline-block;background:var(--soft);color:var(--pri);border-radius:20px;padding:2px 14px;font-size:14px;font-weight:700}
+section{padding:28px 0 6px}h1{font-size:clamp(28px,6vw,44px);line-height:1.4;margin:8px 0;font-weight:800}
+h2{font-size:26px;margin:0 0 6px;font-weight:800}.sub{color:var(--mut);margin:0 0 18px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 16px;font:inherit;cursor:pointer}.chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:15px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pri);border-color:transparent}
+.ok{background:var(--soft);border-radius:12px;padding:14px;margin-top:14px;text-align:center;font-weight:700}
+.err{color:#d6453d;font-size:14px;margin-top:6px}
+.formbox{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;max-width:560px;margin:0 auto}
+.pr{font-weight:800;color:var(--pri)}.mut{color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px))}footer a{color:inherit}.w{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}.w .t{height:140px;display:grid;place-items:center;font-size:52px}.w .d{padding:10px 14px}.w b{display:block}.w small{color:var(--mut)}.bar{height:10px;background:var(--soft);border-radius:8px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--pri);border-radius:8px}</style></head><body><header><div class="logo">نورا سمير<span style="color:var(--mut);font-weight:400;font-size:14px"> · مصممة</span></div><a class="btn" href="#ct">اتواصل معايا</a></header>
+<div class="wrap"><div class="hero"><span class="badge">مصممة جرافيك وهوية بصرية</span><h1>أحوّل فكرتك لهوية بتتذكر</h1><p class="sub">لوجوهات، سوشيال ميديا، وتغليف منتجات. مع 5 سنين خبرة في تصميم العلامات التجارية.</p><a class="btn" href="#works">شوف أعمالي</a></div>
+<section id="works"><h2>أعمالي</h2><div class="chips" id="chips"></div><div class="g" id="list"></div></section>
+<section><h2>مهاراتي</h2><div class="c" id="sk"></div></section>
+<section id="ct"><div class="formbox"><h2>خلّينا نشتغل سوا</h2><label for="n">الاسم</label><input id="n"><label for="e">الإيميل</label><input id="e" type="email"><label for="m">عن مشروعك</label><textarea id="m" rows="3"></textarea><div class="err" id="er" hidden></div><button class="btn" id="b" style="width:100%;margin-top:14px">إرسال</button><div class="ok" id="ok" hidden></div></div></section></div><footer>نموذج Portfolio شخصي تجريبي (Demo) بأسماء وأعمال افتراضية · <a href="../">← 3BN</a></footer><script>const $=s=>document.querySelector(s);const W=[['هوية بصرية','🌿','لوجو وهوية "أخضر"','#d9f0dd'],['هوية بصرية','☕','هوية كافيه "حبّة"','#f3e3d0'],['سوشيال','📱','حملة سوشيال رمضان','#e3dcfa'],['سوشيال','🎉','تصاميم عروض الجمعة','#fde2e2'],['تغليف','📦','تغليف شموع','#fbeed1'],['تغليف','🧴','عبوات منتجات عناية','#d9ebf7']];
+let c='الكل';const cs=['الكل','هوية بصرية','سوشيال','تغليف'];
+function draw(){const ch=$('#chips');ch.innerHTML='';cs.forEach(k=>{const b=document.createElement('button');b.className='chip'+(k===c?' on':'');b.textContent=k;b.onclick=()=>{c=k;draw()};ch.appendChild(b)});
+const l=$('#list');l.innerHTML='';W.filter(x=>c==='الكل'||x[0]===c).forEach(x=>{const d=document.createElement('div');d.className='w';d.innerHTML='<div class="t" style="background:'+x[3]+'"></div><div class="d"><b></b><small></small></div>';d.querySelector('.t').textContent=x[1];d.querySelector('b').textContent=x[2];d.querySelector('small').textContent=x[0];l.appendChild(d)})}
+draw();
+$('#sk').innerHTML=[['Illustrator',95],['Photoshop',90],['Figma',85],['تصميم الهوية',92]].map(s=>'<div>'+s[0]+' <span class="mut">'+s[1]+'%</span><div class="bar"><i style="width:'+s[1]+'%"></i></div></div>').join('');
+$('#b').onclick=()=>{const n=$('#n').value.trim(),e=$('#e').value.trim(),m=$('#m').value.trim(),r=$('#er');
+if(n.length<2||!/^\S+@\S+\.\S+$/.test(e)||m.length<5){r.hidden=false;r.textContent='من فضلك املأ كل الخانات بشكل صحيح.';return}
+r.hidden=true;const o=$('#ok');o.hidden=false;o.textContent='شكرًا '+n+'! تم استلام رسالتك (نسخة تجريبية).'};</script></body></html>

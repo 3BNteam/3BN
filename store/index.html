@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دفء | شموع وعطور منزلية</title>
+<meta name="claude:search" content="نموذج متجر إلكتروني عربي لبيع الشموع والعطور المنزلية والهدايا. تقدر تصفّي المنتجات حسب الفئة وتضيفها لسلة تعرض الكميات والإجمالي. تصميم دافئ بألوان العسل والكريمي ويدعم الوضع الداكن، وشبيه بالمتاجر الصغيرة على Shopify.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6ee;--card:#fff;--ink:#2b2118;--mut:#7a6a5a;--pri:#b9722f;--pri2:#8f541c;--line:#eadfce;--soft:#f3e7d3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17120d;--card:#221b14;--ink:#f3e8d8;--mut:#b4a28c;--pri:#e0974d;--pri2:#c27a35;--line:#3a2f23;--soft:#2c2318}}
+:root[data-theme="dark"]{--bg:#17120d;--card:#221b14;--ink:#f3e8d8;--mut:#b4a28c;--pri:#e0974d;--pri2:#c27a35;--line:#3a2f23;--soft:#2c2318}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font-weight:800;font-size:22px;color:var(--pri)}.logo small{display:block;font-size:11px;font-weight:400;color:var(--mut);margin-top:-6px}
+.cartbtn{position:relative;background:var(--pri);color:#fff;border:0;border-radius:12px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer}
+.cartbtn span{background:#fff;color:var(--pri2);border-radius:20px;padding:0 7px;margin-right:6px;font-size:13px}
+.hero{padding:40px 18px 28px;text-align:center;background:linear-gradient(160deg,var(--soft),var(--bg))}
+.hero h1{font-size:clamp(26px,6vw,40px);margin:0 0 8px;font-weight:800}
+.hero p{color:var(--mut);max-width:520px;margin:0 auto 18px}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:6px 18px 4px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 16px;font:inherit;cursor:pointer}
+.tab.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+main{max-width:1000px;margin:0 auto;padding:16px 18px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.img{height:150px;display:grid;place-items:center;font-size:62px}
+.b{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.b h3{margin:0;font-size:16px}.b .d{color:var(--mut);font-size:13px;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.pr{font-weight:800;color:var(--pri)}
+.add{background:var(--pri);color:#fff;border:0;border-radius:10px;padding:7px 12px;font:inherit;font-weight:600;cursor:pointer}
+.add:active{background:var(--pri2)}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:32px}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;font-size:14px}
+.perk div{font-size:26px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:20px 18px calc(24px + env(safe-area-inset-bottom,0px))}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:.2s;z-index:20}
+.ov.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(380px,92vw);background:var(--card);z-index:21;transform:translateX(-102%);transition:.25s;display:flex;flex-direction:column;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(14px + env(safe-area-inset-bottom,0px))}
+.drawer.show{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:18px;margin-bottom:8px}
+.x{background:none;border:0;font-size:22px;color:var(--ink);cursor:pointer}
+.items{flex:1;overflow:auto}
+.it{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.it .e{font-size:30px}.it .n{flex:1;font-size:14px}.it .n small{display:block;color:var(--mut)}
+.q{display:flex;align-items:center;gap:6px}
+.q button{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;font:inherit}
+.empty{color:var(--mut);text-align:center;padding:40px 0}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding:12px 0}
+.go{width:100%;background:var(--pri);color:#fff;border:0;border-radius:12px;padding:12px;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.msg{background:var(--soft);border-radius:10px;padding:10px;margin-top:10px;font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">دفء<small>شموع وعطور منزلية</small></div>
+  <button class="cartbtn" id="openCart" aria-label="فتح السلة">🛒 السلة <span id="cnt">0</span></button>
+</header>
+<section class="hero">
+  <h1>خلّي بيتك أدفأ</h1>
+  <p>شموع معطّرة وعطور منزلية وهدايا مصنوعة بعناية. شحن لكل المحافظات والدفع عند الاستلام.</p>
+</section>
+<div class="tabs" id="tabs"></div>
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="perks">
+    <div class="perk"><div>🚚</div>شحن لكل المحافظات</div>
+    <div class="perk"><div>💵</div>الدفع عند الاستلام</div>
+    <div class="perk"><div>🎁</div>تغليف هدايا مجاني</div>
+    <div class="perk"><div>↩️</div>استبدال خلال 14 يوم</div>
+  </div>
+</main>
+<footer>دفء — نموذج متجر تجريبي (Demo) بمنتجات وأسعار افتراضية · <a href="../" style="color:inherit">← 3BN</a></footer>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="سلة المشتريات">
+  <div class="dh"><span>سلتك</span><button class="x" id="closeCart" aria-label="إغلاق">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="tot"><span>الإجمالي</span><span id="tot">0 ج.م</span></div>
+  <button class="go" id="go">إتمام الطلب</button>
+  <div class="msg" id="msg" hidden></div>
+</aside>
+
+<script>
+const P=[
+ {id:1,n:'شمعة لافندر',d:'شمع صويا طبيعي، تحترق 40 ساعة',p:180,c:'شموع',e:'🕯️',g:'#e6dcf5'},
+ {id:2,n:'شمعة فانيليا وعسل',d:'رائحة دافئة ومريحة',p:160,c:'شموع',e:'🍯',g:'#f8e3b8'},
+ {id:3,n:'شمعة قرفة وبرتقال',d:'مناسبة لأجواء الشتاء',p:170,c:'شموع',e:'🍊',g:'#fbd9bd'},
+ {id:4,n:'موزّع عطر عود',d:'عطر ثابت مع أعواد الانتشار',p:320,c:'عطور',e:'🌿',g:'#d6e8d2'},
+ {id:5,n:'رذاذ غرف زهور',d:'رشّة منعشة للمجلس والغرف',p:140,c:'عطور',e:'🌸',g:'#f6d8e2'},
+ {id:6,n:'عطر سيارة',d:'عطر مركّز يدوم أسابيع',p:90,c:'عطور',e:'🚗',g:'#d4e4f2'},
+ {id:7,n:'طقم هدية صغير',d:'3 شموع بتغليف أنيق',p:450,c:'هدايا',e:'🎁',g:'#f5d5d0'},
+ {id:8,n:'بوكس القهوة والشمع',d:'شمعة + كوب + مفاجأة',p:520,c:'هدايا',e:'☕',g:'#e9dccb'}
+];
+const cats=['الكل','شموع','عطور','هدايا'];let cat='الكل';const cart={};
+const $=s=>document.querySelector(s);
+const fmt=n=>n.toLocaleString('en-US')+' ج.م';
+function tabs(){const t=$('#tabs');t.innerHTML='';cats.forEach(c=>{const b=document.createElement('button');b.className='tab'+(c===cat?' on':'');b.textContent=c;b.onclick=()=>{cat=c;tabs();grid()};t.appendChild(b)})}
+function grid(){const g=$('#grid');g.innerHTML='';P.filter(x=>cat==='الكل'||x.c===cat).forEach(x=>{
+ const d=document.createElement('div');d.className='p';
+ d.innerHTML='<div class="img" style="background:'+x.g+'">'+x.e+'</div><div class="b"><h3></h3><div class="d"></div><div class="row"><span class="pr"></span><button class="add">أضف للسلة</button></div></div>';
+ d.querySelector('h3').textContent=x.n;d.querySelector('.d').textContent=x.d;d.querySelector('.pr').textContent=fmt(x.p);
+ d.querySelector('.add').onclick=()=>{cart[x.id]=(cart[x.id]||0)+1;draw();pulse()};g.appendChild(d)})}
+function pulse(){const b=$('#openCart');b.style.transform='scale(1.08)';setTimeout(()=>b.style.transform='',160)}
+function draw(){const it=$('#items');it.innerHTML='';let tot=0,n=0;
+ Object.keys(cart).forEach(id=>{const q=cart[id];if(!q)return;const x=P.find(y=>y.id==id);tot+=x.p*q;n+=q;
+  const r=document.createElement('div');r.className='it';
+  r.innerHTML='<div class="e"></div><div class="n"><span></span><small></small></div><div class="q"><button>+</button><b></b><button>−</button></div>';
+  r.querySelector('.e').textContent=x.e;r.querySelector('.n span').textContent=x.n;r.querySelector('small').textContent=fmt(x.p);
+  const bs=r.querySelectorAll('button');r.querySelector('b').textContent=q;
+  bs[0].onclick=()=>{cart[id]++;draw()};bs[1].onclick=()=>{cart[id]--;draw()};it.appendChild(r)});
+ if(!n){it.innerHTML='<div class="empty">السلة فاضية، اختار منتجاتك 🕯️</div>'}
+ $('#cnt').textContent=n;$('#tot').textContent=fmt(tot);$('#go').disabled=!n;$('#go').style.opacity=n?1:.5}
+function open(v){$('#drawer').classList.toggle('show',v);$('#ov').classList.toggle('show',v)}
+$('#openCart').onclick=()=>{$('#msg').hidden=true;open(true)};$('#closeCart').onclick=()=>open(false);$('#ov').onclick=()=>open(false);
+$('#go').onclick=()=>{const m=$('#msg');m.hidden=false;m.textContent='شكرًا لك! دي نسخة تجريبية، وفي المتجر الحقيقي هنا بتظهر صفحة بيانات الشحن والدفع.'};
+tabs();grid();draw();
+</script>
+</body>
+</html>
