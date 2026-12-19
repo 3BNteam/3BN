@@ -1,0 +1,2 @@
+[functions.notify-new-client]
+verify_jwt = false
