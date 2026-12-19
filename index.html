@@ -139,7 +139,7 @@ footer{text-align:center;color:#7d7357;font-size:13px;padding:40px 18px calc(30p
 <footer><span data-k="ft"></span></footer>
 
 <script>
-const SUPABASE_CONFIG={url:'https://YOUR_PROJECT_ID.supabase.co',anonKey:'YOUR_SUPABASE_ANON_KEY'};
+const SUPABASE_CONFIG={url:'https://qfwdrolykmrozdszrwbh.supabase.co',anonKey:'sb_publishable_Hif4XbTKqONVCeYyxOLG_Q_BQ0FEyWR'};
 const T={
 ar:{n1:'خدماتنا',n2:'أعمالنا',n3:'طريقة العمل',n4:'تواصل',eb:'استوديو تصميم وتطوير مواقع',h1:'مواقع مصمّمة بعناية لتنمّي أعمالك',hp:'بنصمم وننفّذ مواقع ومتاجر إلكترونية وأنظمة ويب سريعة ومتوافقة مع الموبايل، بالعربي والإنجليزي.',c1:'شوف أعمالنا',c2:'ابدأ مشروعك',
 s1s:'ما نقدمه',s1:'خدماتنا',s2s:'المعرض',s2:'أعمالنا',s2p:'نماذج تجريبية لأنشطة افتراضية، افتحها وجرّبها بنفسك.',s3s:'كيف نعمل',s3:'طريقة العمل',s4s:'لماذا نحن',s4:'ليه 3BN؟',
@@ -196,7 +196,7 @@ document.getElementById('lead-form').addEventListener('submit',async event=>{
  const data=new FormData(form);
  button.disabled=true;status.textContent=T[lang].sending;
  try{
-  const response=await fetch(SUPABASE_CONFIG.url.replace(/\/$/,'')+'/rest/v1/client_requests',{method:'POST',headers:{apikey:SUPABASE_CONFIG.anonKey,Authorization:'Bearer '+SUPABASE_CONFIG.anonKey,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({name:String(data.get('name')).trim(),phone:String(data.get('phone')).trim(),service:data.get('service'),message:String(data.get('message')).trim()})});
+  const response=await fetch(SUPABASE_CONFIG.url.replace(/\/$/,'')+'/rest/v1/client_requests',{method:'POST',headers:{apikey:SUPABASE_CONFIG.anonKey,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({name:String(data.get('name')).trim(),phone:String(data.get('phone')).trim(),service:data.get('service'),message:String(data.get('message')).trim()})});
   if(!response.ok)throw new Error('Supabase request failed with status '+response.status);
   form.reset();status.textContent=T[lang].leadSuccess;
  }catch(error){console.error(error);status.textContent=T[lang].leadError}
