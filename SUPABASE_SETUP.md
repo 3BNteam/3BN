@@ -17,7 +17,7 @@ Notifications need working provider accounts and credentials; the site cannot se
 3. Set up a Meta WhatsApp Business Cloud API sender. Add `01032035860` as the recipient allowed to receive test messages.
 4. In WhatsApp Manager, create and get approval for an Arabic **Utility** message template named `new_website_request` with this body, in this order:
 
-   `تم تسجيل طلب جديد على موقع 3BN. الاسم: {{1}}. الهاتف: {{2}}. الخدمة: {{3}}. التفاصيل: {{4}}.`
+   `تم تسجيل طلب جديد على موقع AI CODAA. الاسم: {{1}}. الهاتف: {{2}}. الخدمة: {{3}}. التفاصيل: {{4}}.`
 
    Keep all four placeholders in the same order. Outside an open WhatsApp customer-service window, the approved template is required to send a proactive notification.
 
@@ -26,7 +26,7 @@ Notifications need working provider accounts and credentials; the site cannot se
    ```sh
    supabase secrets set \
      RESEND_API_KEY=re_... \
-     RESEND_FROM_EMAIL="3BN Website <notifications@your-verified-domain.com>" \
+     RESEND_FROM_EMAIL="AI CODAA <notifications@your-verified-domain.com>" \
      WHATSAPP_PHONE_NUMBER_ID=... \
      WHATSAPP_ACCESS_TOKEN=... \
      WHATSAPP_RECIPIENT=201032035860 \
